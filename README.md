@@ -4,7 +4,7 @@
 
 Je construis surtout des outils que j'utilise tous les jours : une app Mac pour travailler avec des agents IA, un entraîneur de blackjack, un éditeur de matchs de ping-pong.
 
-[eliot.gourdoux@epitech.eu](mailto:eliot.gourdoux@epitech.eu) · Français natif, anglais courant (C1/C2) · En recherche d'un stage de fin d'études de 6 mois en 2027
+[eliot.gourdoux@epitech.eu](mailto:eliot.gourdoux@epitech.eu) · [LinkedIn](https://www.linkedin.com/in/eliot-gourdoux) · Français natif, anglais courant (C1/C2) · En recherche d'un stage de fin d'études de 6 mois en 2027
 
 ---
 
