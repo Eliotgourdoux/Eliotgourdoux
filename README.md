@@ -20,13 +20,17 @@ App macOS qui affiche les sessions Claude Code comme une conversation : réponse
 
 Entraînement à la stratégie de base du blackjack dans le navigateur, avec animations de jetons et suivi de progression. JavaScript.
 
+### [YouTube Cast pour Safari](https://github.com/Eliotgourdoux/youtube-cast-safari)
+
+Safari n'a pas de bouton Cast, alors j'en ai ajouté un. Un clic, et la TV reprend la vidéo au même moment, pendant que la page devient une télécommande. L'app YouTube du Chromecast plafonne à 360p : un relais HLS qui tourne sur le Mac lui envoie le flux en 1080p60, sans réencodage. Python, JavaScript, ffmpeg.
+
 ### [Ping Pong Edit](https://github.com/Eliotgourdoux/ping-pong-edit)
 
 Application desktop pour couper un match de ping-pong, marquer les points et exporter une vidéo montée. Python, PySide6, ffmpeg. [Installeur Windows](https://github.com/Eliotgourdoux/ping-pong-edit-releases).
 
 ### [Safari Userscripts](https://github.com/Eliotgourdoux/safari-userscripts)
 
-Vitesse de lecture YouTube qui survit à la navigation, grille YouTube réglable, suivi des abonnés Instagram avec garde-fou contre les scans incomplets. JavaScript.
+YouTube décide seul du nombre de vidéos par ligne. YouTube Row Fixer impose une grille de 4 vidéos par ligne en pleine largeur, posts et Shorts compris, en aplatissant les lignes que YouTube précalcule. JavaScript.
 
 ---
 
