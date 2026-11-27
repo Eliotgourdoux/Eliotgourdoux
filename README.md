@@ -14,6 +14,8 @@ Je construis surtout des outils que j'utilise tous les jours : une app Mac pour 
 
 App macOS qui affiche les sessions Claude Code comme une conversation : réponses mises en forme, aperçus de médias et de diagrammes, reprise des sessions, recherche. Swift.
 
+Sa version iPhone, une appli web servie par le Mac à travers Tailscale, permet de piloter toutes les sessions à distance : lire, répondre, accepter une permission, dicter un message transcrit sur le Mac.
+
 ### Jarvis, un assistant IA sur trois appareils
 
 Des bots Telegram reliés à des sessions Claude Code persistantes : Jarvis sur le Mac, Ultron sur un serveur Ubuntu. Je les pilote depuis l'iPhone, par écrit ou en vocal transcrit en local (whisper.cpp), et Jarvis peut confier une tâche à Ultron à travers Tailscale. Code privé : il touche à mes machines.
