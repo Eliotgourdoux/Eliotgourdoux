@@ -14,6 +14,10 @@ Je construis surtout des outils que j'utilise tous les jours : une app Mac pour 
 
 App macOS qui affiche les sessions Claude Code comme une conversation : réponses mises en forme, aperçus de médias et de diagrammes, reprise des sessions, recherche. Swift.
 
+### Jarvis, un assistant IA sur trois appareils
+
+Des bots Telegram reliés à des sessions Claude Code persistantes : Jarvis sur le Mac, Ultron sur un serveur Ubuntu. Je les pilote depuis l'iPhone, par écrit ou en vocal transcrit en local (whisper.cpp), et Jarvis peut confier une tâche à Ultron à travers Tailscale. Code privé : il touche à mes machines.
+
 ### [Blackjack Trainer](https://github.com/Eliotgourdoux/blackjack-trainer)
 
 <a href="https://github.com/Eliotgourdoux/blackjack-trainer"><img src="https://raw.githubusercontent.com/Eliotgourdoux/blackjack-trainer/main/docs/capture.png" width="720" alt="Blackjack Trainer"></a>
