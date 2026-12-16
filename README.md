@@ -1,6 +1,6 @@
 # Eliot Gourdoux
 
-Étudiant à Epitech Paris (promo 2027), de retour d'une année d'échange à California State University, Long Beach. Développeur IA et data chez Roy, un moteur de recherche de jurisprudence augmenté par l'IA.
+Étudiant à Epitech Paris (promo 2027), de retour d'une année d'échange à California State University, Long Beach. Développeur IA et data chez Roy.
 
 Je construis surtout des outils que j'utilise tous les jours : une app Mac pour travailler avec des agents IA, un entraîneur de blackjack, un éditeur de matchs de ping-pong.
 
